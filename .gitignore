@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+venv/
+env/
+.env
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Arquivos gerados (Resultados)
+# Você pode optar por manter ou não os resultados no git.
+# Geralmente não se commita dados de saída massivos, mas como é TCC, talvez queira manter os cenários.
+# Vou deixar comentado para você decidir.
+# geocoding/cenarios/*.csv
+geocoding/cenarios/*.html
+*.html
+*.csv
+
+# Exceção: Manter os arquivos base
+!geocoding/Escolas.csv
+!geocoding/Alunos.csv
+
